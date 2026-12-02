@@ -1091,3 +1091,36 @@ button, input, textarea { font: inherit; color: inherit; }
 @media (max-width: 860px) {
   .exp-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Sobre: ficha ---------- */
+.about-facts { padding: 10px 26px; }
+.about-facts .meta { margin: 0; padding: 0; border: 0; background: none; }
+.about-facts .meta li { font-size: 14.5px; }
+
+/* ---------- Competências (4 grupos) ---------- */
+.skills-grid { grid-template-columns: repeat(4, 1fr); }
+.skill-card { padding: 28px; }
+.skill-card h3 { font-size: 20px; }
+.skill-card.front .skill-icon { color: #f97316; }
+.skill-card.back .skill-icon { color: #c084fc; }
+.skill-card.data .skill-icon { color: #22d3ee; }
+.skill-card.tools .skill-icon { color: #facc15; }
+
+/* ---------- Formação ---------- */
+.edu-grid { grid-template-columns: repeat(2, 1fr); }
+.edu-period {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: var(--accent-2);
+  margin-bottom: 6px;
+}
+@media (max-width: 1024px) {
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .skills-grid, .edu-grid { grid-template-columns: 1fr; }
+  .about-facts .meta li { flex-direction: column; gap: 2px; }
+  .about-facts .meta li span:last-child { text-align: left; }
+}
